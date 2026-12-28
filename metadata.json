@@ -1,0 +1,6 @@
+{
+  "name": "台股分析實驗室",
+  "description": "使用 yfinance 概念與標準化分析函式打造的台股教學實驗室，提供 2330.TW、2317.TW、0050.TW 的調整後價格與 SMA、標準化績效、年化波動率、最大回撤與離線測試驗證。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
